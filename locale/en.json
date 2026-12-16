@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Delete chats",
+    "description": "Adds a Delete chat action to every chat row in the sidebar: open the row's ... menu or use the trash button that appears on hover, then confirm in the dialog. The delete_chat tool lets the agent do the same for a chat you name. Deleting removes the chat's stored conversation log from disk permanently, together with hidden side and subagent histories that belong to it. A chat whose agent is still running is stopped and archived first; DSH keeps that agent in memory until restart, so an archived copy may remain under archived chats until DSH restarts, while the stored log is already gone. The plugin cannot delete chats stored by backends without a file location, such as SQLite, and shared message attachments are kept. Turning the plugin off removes the action and tool and leaves existing chats untouched."
+  }
+}
