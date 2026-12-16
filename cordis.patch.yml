@@ -1,0 +1,3 @@
+- insert:
+    - id: chat-delete
+      name: '@local/chat-delete'
